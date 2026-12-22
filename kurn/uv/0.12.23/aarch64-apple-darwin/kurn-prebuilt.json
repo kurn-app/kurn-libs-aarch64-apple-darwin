@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "50487ae565ccd96e499056b4674d438f4c53170202617b4c759defe0c6a1b544",
+  "consumer": "kurn",
+  "license_files": [
+    "LICENSE",
+    "LICENSE.APACHE"
+  ],
+  "macos_floor": "11.0",
+  "package": "uv",
+  "target": "aarch64-apple-darwin",
+  "version": "0.12.23"
+}

@@ -1,0 +1,14 @@
+{
+  "consumer": "kurn-addon-llama",
+  "cuda": false,
+  "cuda_version": null,
+  "license_files": [
+    "LICENSE"
+  ],
+  "macos_floor": "13.3",
+  "package": "llama-cpp",
+  "source_revision": "d81235049384534c167caea52b85a694f6103d14",
+  "target": "aarch64-apple-darwin",
+  "version": "0.1.161",
+  "wrapper_revision": "06d69ff7c96dacd5fd732479540de0f2c75eb560"
+}
